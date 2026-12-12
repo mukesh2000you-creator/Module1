@@ -9,6 +9,9 @@ To write a Python program to read a string from the user and then print it.
 3. Print the value stored in the variable.
 
 ## 🧾 Program
+Name: Mukesh Manohar  
+Reg no: 26019585
+
 <img width="421" height="65" alt="Screenshot 2026-12-10 103514" src="https://github.com/user-attachments/assets/65d491b1-7f2c-4e34-8280-4ebb3b4a8d04" />
 
 ## Output

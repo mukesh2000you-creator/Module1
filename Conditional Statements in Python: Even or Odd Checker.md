@@ -12,6 +12,9 @@ To write a Python program to check whether the given number is **even** or **odd
 4. End the program.
 
 ## 🧾 Program
+Name: Mukesh Manohar  
+Reg no: 26019585
+
 <img width="357" height="171" alt="Screenshot 2026-12-10 102518" src="https://github.com/user-attachments/assets/e38e866c-56f9-45a9-9627-841d8b5bae6e" />
 
 
