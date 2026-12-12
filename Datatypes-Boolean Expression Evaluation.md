@@ -18,13 +18,25 @@ To write a Python program that evaluates and prints the results of boolean and a
 Name: Mukesh Manohar  
 Reg no: 26019585
 
-<img width="214" height="230" alt="Screenshot 2026-12-10 102741" src="https://github.com/user-attachments/assets/d5f31aa9-d08f-4fd9-bc57-120bdc2e1add" />
+```python
+a = (0 == True)
+b = (False == False)
+c = True + True
+d = False + 9
 
+print("a is", a)
+print("b is", b)
+print("c:", c)
+print("d:", d)
+```
 
 ## Output
-
-<img width="144" height="150" alt="Screenshot 2026-12-10 102748" src="https://github.com/user-attachments/assets/be968899-ec4e-4195-a85f-8b34df2025d8" />
+```text
+a is False
+b is True
+c: 2
+d: 9
+```
 
 ## Result
-
-Thus, the Python program to evaluate boolean and arithmetic expressions involving True and False was written and executed successfully, and the output was verified.
+The expressions evaluate to `False`, `True`, `2`, and `9`, respectively.

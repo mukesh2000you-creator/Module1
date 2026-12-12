@@ -14,14 +14,25 @@ To write a Python program to check whether the given number is **even** or **odd
 ## 🧾 Program
 Name: Mukesh Manohar  
 Reg no: 26019585
+```python
+a = int(input("Enter an integer: "))
 
-<img width="357" height="171" alt="Screenshot 2026-12-10 102518" src="https://github.com/user-attachments/assets/e38e866c-56f9-45a9-9627-841d8b5bae6e" />
-
-
+if a % 2 == 0:
+    print("EVEN")
+else:
+    print("ODD")
+```
 ## Output
-<img width="255" height="297" alt="Screenshot 2026-12-10 102549" src="https://github.com/user-attachments/assets/21b3cac5-668e-4df5-be58-f88220789c39" />
+For an input of `8`:
+```text
+Enter an integer: 8
+EVEN
+```
 
-
+For an input of `-3`:
+```text
+Enter an integer: -3
+ODD
+```
 ## Result
-
-Thus, the Python program to check whether the given number is even or odd using if...else statements was written and executed successfully, and the output was verified.
+The program correctly identifies positive and negative integers as even or odd.

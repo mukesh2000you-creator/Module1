@@ -15,13 +15,26 @@ To write a Python program that reads two integers, creates a complex number usin
 Name: Mukesh Manohar  
 Reg no: 26019585
 
-<img width="245" height="206" alt="Screenshot 2026-12-10 103404" src="https://github.com/user-attachments/assets/b5f2ae5b-24f3-468d-970c-895b2b1f4384" />
+```python
+a = int(input("Enter the real part (integer): "))
+b = int(input("Enter the imaginary part (integer): "))
 
+x = complex(a, b)
+
+print("Complex number:", x)
+print("Real part:", x.real)
+print("Imaginary part:", x.imag)
+```
 
 ## Output
-
-<img width="192" height="172" alt="Screenshot 2026-12-10 103300" src="https://github.com/user-attachments/assets/7db5e9a1-0466-4803-9a8b-c1a3bb1bdda2" />
-
+For inputs `-4` and `7`:
+```text
+Enter the real part (integer): -4
+Enter the imaginary part (integer): 7
+Complex number: (-4+7j)
+Real part: -4.0
+Imaginary part: 7.0
+```
 
 ## Result
-Thus, the Python program to create a complex number from two integers and print its real and imaginary parts was written and executed successfully, and the output was verified.
+The program constructs and displays the complex number and each of its components.
